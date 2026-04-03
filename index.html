@@ -1,12 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="./styles/style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap"
+        rel="stylesheet">
     <title>Vestidor</title>
 </head>
+
 <body>
     <header>
         <h1>👚 Vestidor Animal crossing 👖</h1>
@@ -15,22 +18,37 @@
     <main>
         <section class="container">
             <div class="previous-div">
-                <div><img src="./img/previous.svg" alt="Flecha hacia atrás"></div>
-                <div><img src="./img/previous.svg" alt="Flecha hacia atrás"></div>
-                <div><img src="./img/previous.svg" alt="Flecha hacia atrás"></div>
-                <div><img src="./img/previous.svg" alt="Flecha hacia atrás"></div>
+                <button class="flecha-atras-acc"><img src="./img/previous.svg" alt="Flecha hacia atrás"></button>
+                <button class="flecha-atras-camisetas"><img src="./img/previous.svg" alt="Flecha hacia atrás"></button>
+                <button class="flecha-atras-pantalones"><img src="./img/previous.svg" alt="Flecha hacia atrás"></button>
+                <button class="flecha-atras-zapatos"><img src="./img/previous.svg" alt="Flecha hacia atrás"></button>
             </div>
 
-            <div class="pantalla"><img src="./img/fondo.jpg" alt="Habitación AC"></div>
+            <div class="pantalla">
+                <img src="./img/fondo.jpg" class="fondo">
+
+                <div class="personaje">
+                    <img src="./img/cuerpo.png" class="cuerpo">
+
+                    <img id="zapato" class="layer">
+                    <img id="pantalon" class="layer">
+                    <img id="camiseta" class="layer">
+                    <img id="accesorio" class="layer">
+                    <img id="coletero" class="layer">
+                </div>
+            </div>
+
+
 
             <div class="next-div">
-                <div><img src="./img/next.svg" alt="Flecha hacia atrás"></div>
-                <div><img src="./img/next.svg" alt="Flecha hacia atrás"></div>
-                <div><img src="./img/next.svg" alt="Flecha hacia atrás"></div>
-                <div><img src="./img/next.svg" alt="Flecha hacia atrás"></div>
-            </div>  
+                <button class="flecha-delante-acc"><img src="./img/next.svg" alt="Flecha hacia delante"></button>
+                <button class="flecha-delante-camisetas"><img src="./img/next.svg" alt="Flecha hacia delante"></button>
+                <button class="flecha-delante-pantalones"><img src="./img/next.svg" alt="Flecha hacia delante"></button>
+                <button class="flecha-delante-zapatos"><img src="./img/next.svg" alt="Flecha hacia delante"></button>
+            </div>
         </section>
     </main>
-    
+    <script src="./script.js"></script>
 </body>
+
 </html>

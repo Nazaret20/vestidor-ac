@@ -19,13 +19,13 @@ header {
 
 main {
     width: 70%;
-    margin: 0 auto;
+    margin: 4rem auto;
 }
 
 .container {
     display: flex;
     justify-content: space-between;
-    gap: 20px;
+    gap: 50px;
     width: 100%;
     border: 4px solid rgb(255, 187, 198);
     background-color: rgb(255, 212, 219);
@@ -40,21 +40,117 @@ main {
     align-items: center; 
 }
 
-.previous-div img {
-    padding-right: 30px;
+.previous-div img, .next-div img  {
+    cursor: pointer;
+    padding: 1rem;
 }
 
+.previous-div img  {
+    padding-left: 21px;
+}
 
-.next-div img {
-    padding-left: 30px;
-    border: 2px solid ;
+button {
+    background-color: transparent;
+    border: none;
+    border: 1px solid;
+}
+
+button:hover {
+    background-color: rgba(245, 168, 168, 0.406);
 }
 
 .pantalla {
     width: 100%;
     object-fit: cover;
+    position: relative;
 }
-.pantalla img {
+
+.fondo {
     width: 100%;
-    border: 4px solid rgb(88, 88, 88);
+    filter: brightness(80%);
+    border: 10px solid rgb(88, 88, 88);
+}
+
+.personaje {
+    width: 80%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.cuerpo {
+    width: 100%;
+    display: block;
+}
+
+.layer {
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.slide-out-left {
+    animation: slideOutLeft 180ms ease-in forwards;
+}
+
+.slide-in-right {
+    animation: slideInRight 220ms ease-out forwards;
+}
+
+.slide-out-right {
+    animation: slideOutRight 180ms ease-in forwards;
+}
+
+.slide-in-left {
+    animation: slideInLeft 220ms ease-out forwards;
+}
+
+@keyframes slideOutLeft {
+    from {
+        transform: translateX(0);
+        opacity: 1;
+    }
+
+    to {
+        transform: translateX(-24px);
+        opacity: 0;
+    }
+}
+
+@keyframes slideInRight {
+    from {
+        transform: translateX(24px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideOutRight {
+    from {
+        transform: translateX(0);
+        opacity: 1;
+    }
+
+    to {
+        transform: translateX(24px);
+        opacity: 0;
+    }
+}
+
+@keyframes slideInLeft {
+    from {
+        transform: translateX(-24px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
 }
